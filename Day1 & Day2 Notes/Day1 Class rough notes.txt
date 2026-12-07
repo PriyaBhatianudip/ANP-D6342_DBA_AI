@@ -1,0 +1,67 @@
+-> excel files
+-> websites/ Kaggle
+-> csv files
+-> json
+-> xml
+-> database
+-> pdf files/ images/videos
+-> simple text files
+----------------------------------------
+End to End data analytics workflow
+-----------------------------------
+->1.  to collect data
+->2.  data cleaning
+->3.  data storage management
+->4.  data analysis
+->5.  predict analytics
+->6. business intelligence reporting
+->7. final outcome(business decisions)
+---------------------------------------------------------------------
+Question : "Imagine you own an online shopping company. You sold 10,000 products last month, but this month your sales have dropped by 20%. What would you do?"
+-> analyse the fast selling products
+-> marketing/advertisement
+-> offer discounts
+-> watch competitors 
+-> customer feedback
+-> shortlist daily use products
+->  analyse demand/ supply ratio of products
+
+How would you know which action is correct?
+Answer : businesses use data to make informed decisions instead of relying only on assumptions.
+
+What is Data?
+--------------
+collection of raw facts, figures, observations, measurements of the meaningful contexts.
+
+id = dkkkkk8989
+name = akaash
+age = 23
+
+Information : 
+-------------
+it is the processed data which has some meaning and is meant to provide knowledge about a particular thing, person or place. 
+-> collection of related data.
+
+Data Analytics 
+--------------
+it is the process of collecting, cleaning, transforming, analysing and interpreting data to discover useful insights and support decision making.
+------------------------------------------
+if() function
+--------------
+it is used to check a condition, and based on true and false, we can decide what to do when the condition is true or false.
+=if(condition, true, false)
+
+To check nested condition
+>=90   A
+>=80   B
+>=70   C
+>=60   D
+>=50   E
+<50  Fail
+=if(d2>=90, "A", if(d2>=80, "B", if(d2>=70, "C", if(d2>=60, "D", if(d2>=50, "E", "Fail)))))
+
+
+ 
+
+
+

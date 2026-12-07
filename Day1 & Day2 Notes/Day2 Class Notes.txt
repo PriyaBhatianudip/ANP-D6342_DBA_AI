@@ -1,0 +1,11 @@
+Excel
+-----
+Basic Terms
+1. Workbook :  It is an excel file which contains one or more worksheets.
+2. Worksheet :  a spreadsheet within  a workbook, where we enter, process data.
+3. Row :  It is an horizontal arrangement, where we can input our data, usually identified by row numbers. Maximum number of rows 1048576.
+4. Column :  it is a vertical arrangement, where we can put data in vertical format. Every column in excel has a unique identifier in the form of alphabets.
+maximum number of columns are 16384.
+5. Cell :  It is known as intersection of a row and column. Here we input values, formulas, data etc.
+6. cell address :  In excel, every cell has a unique address, that is a combination of row number and column alphabet, such as b15 (b columns, 15th row).
+7. cell range :  a collection of cells like if we are selecting all the cells between A1 and b14  :  then the cell range will be a1:b14.

@@ -1,0 +1,41 @@
+Basic Excel Functions and Formulas
+Formula :  An expression created by the user to perform calculations
+example   = a2*0.05
+
+Functions :   this is a predefined formula provided by excel.
+Example  =sum(23,343)  or =sum(a2,a4,...) or =sum(a2:f2)
+
+--------------------------------
+1. sum() : it is used to add all the values provided in this function.
+Syntax :  
+=sum(value1, value2,...)
+=sum(startrange: end range)
+
+2. average :  it is used to calculate the average.
+Syntax 
+=average(value1, value2,....)
+=average(startrange:endrange)
+
+3. count():  it is used to count all the numerical values in the given range or cell address or values.
+Syntax :
+=count(value1, value2,...)
+=count(startrange:endrange)
+
+4. counta(): It is used to count  all the non-empty cells in the given range.
+Syntax
+=counta(value1, value2,...)
+=counta(startrange:endrange)
+
+5. min():  it returns the lowest numerical value from the given range.
+Syntax:
+=min(value1, value2,...)
+=min(startrange:endrange)
+
+6. max() : It returns the greatest numerical value from the given range.
+Syntax:
+=max(value1, value2,...)
+=max(startrange:endrange)
+
+7. today() :  it returns the current system date and time.
+Syntax :
+= today()

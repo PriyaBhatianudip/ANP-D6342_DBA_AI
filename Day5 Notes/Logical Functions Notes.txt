@@ -1,0 +1,37 @@
+Logical Functions 
+-----------------
+Logical functions are used to compare values and returns either True or False.
+if()
+and() :  it can contain multiple conditions and returns true only if all the conditions return true, otherwise it returns false.
+or() : it can contain multiple conditions and it returns true if any of the condition is true. it returns false, when all the conditions are false.
+not():  it changes the value of a condition result from True to False and False to True. 
+count():it is used to count all numeric values.
+	=count(range)
+6. countif():  it counts those cells which satisfies the given condition.
+Syntax:
+	=countif(range, criteria)
+colheader       A          B              C
+rownumber   1  sno	fruitname	price
+ 	    2   1	apple		 50
+	    3   2       guava            67
+	    4   3       apple            78
+	    5   4       pear             89
+	    6   5       apple            90
+
+Q. count how many records of apple are there?
+Ans   = countif(b2:b6, "apple")    3
+
+Q.  count cells whose price is greater than and equals to 70.
+Ans  =  countif(c2:c6,">=70")   3
+
+7. countifs():  it counts the cells, who satisfies all the criteria. 
+Syntax:
+	=countifs(criteria_range1, criteria1,criteria_range2, criteria2,.....
+	criteria_range_n, criteria_n)
+
+
+
+
+
+
+  

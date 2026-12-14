@@ -1,0 +1,21 @@
+Functions
+----------
+1. if():  it compares two values and performs the operations according to the result of condition. 
+Syntax:
+= if(condition, true statement, false statement)
+ 
+=> to compare two numbers:-
+=if(23>24, "first value is greater", "second value is greater")
+-------------------------------------
+Shortcut key :  ctrl+d : to copy formula to below cells
+2. count(): It is used to count the cells which contains the numeric values.
+=count(start:end)
+3. counta(): it counts all the non-empty cells.
+=counta(start:end)
+4. countif(): it counts the cells which satisfies the given criteria.
+=countif(range, "criteria")
+5. countifs():  it counts the cells where all the conditions are true.
+=countifs(range1, criteria1, range2, criteria2,....)
+6. or() : It is a logical function which returns true if any of the given conditions is true. It returns false, if all the conditions are false.
+=countif(range, or(condition1, condition2))
+7. 

@@ -1,0 +1,11 @@
+1. Basic Excel - overview
+2. Advance Excel - formulas, functions, visualization(diagrams, graphs, charts etc), advance excel topics -  validations, conditional formatting, power query, pivot tables etc.
+3. Power BI -  visualizations,  dax formulas, measures, python/db integrations
+4. SQL -Structured Query Language
+5. Python  - basics, pandas, numpy, matplot lib etc.
+6. Generative AI  -  Self learning tool
+------------------------------------------------
+->  Every student has to complete labs, mcq, aptitude test.
+->  complete two projects
+->  after each module -  mock interview will be there.
+->  student needs to complete the module end test, after each module is finished. 

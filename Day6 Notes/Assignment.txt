@@ -1,0 +1,13 @@
+- formatting 
+- if, sum, average, count, countif, countifs()
+- conditional formatting
+----------------------------------------------------
+Understand sales performance
+------------------------------
+RetailMart is a retail company operating in different regions of India. The company has noticed that some employees are achieving their sales targets while others are consistently underperforming.
+The Sales Manager wants to understand:
+Which employees are achieving their targets?
+Which regions are performing better?
+Who needs improvement?
+How many employees have achieved their targets?
+You are working as a Data Analyst at RetailMart. Your task is to analyse the sales data and help management make better decisions.

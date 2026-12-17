@@ -1,0 +1,54 @@
+Lookup Functions
+-----------------
+Lookup functions are used to search for a specific information in a dataset and retrieve corresponding information from another column or row.
+
+They are useful when working with large datasets where manually searching for information is time consuming.
+There are many types of lookup functions :-
+1. vlookup() :  it stands for vertical lookup. It searches for a value in the first column  and returns the value from the corresponding columns on the right side.
+there is one limitation of this function, that it can't return any value from the left side columns.
+Syntax:
+=vlookup(lookup value, tablearray or range, col_index_num, [range_lookup])
+
+-> lookup value :  it is the value which we want to search.
+-> tablearray or range : this is the range of cells, where we will look and retrieve value from.
+->  col_index_num :  this is the index number of the column from which we want to get the value.
+-> range_lookup(optional) :  it is either true or false. True is for approximate match and false is for exact match. 
+
+2. hlookup():  It stands for Horizontal lookup. it search for a value in the first row of a selected table and returns the corresponding value from the another rows.
+
+Syntax : 
+	= hlookup(lookup value, table array, row_index_num, [range lookup])
+
+-> lookup value :  it is the value which we want to search.
+-> tablearray or range : this is the range of cells, where we will look and retrieve value from.
+->  row_index_num :  this is the index number of the row from which we want to get the value.
+-> range_lookup(optional) :  it is either true or false. True is for approximate match and false is for exact match. 
+
+3. xlookup():  it is a modern and more flexible lookup function available in Microsoft 365, excel 2021 and later versions.
+It can search values from both vertically and horizontally.
+Unlike vlookup , xlookup can retrieve values from columns on either side of the lookup columns.
+Syntax
+ = xlookup(lookup value, lookup array, return array, [if_not_found], [match_mode], [search_mode])
+
+-> lookup value :  it is the value which we want to search.
+-> tablearray or range : this is the range of cells, where we will look.
+-> return array :  range from which we want to retrieve values.
+-> if_not_found :  Message to display in case value is not found.
+-> match_mode :   defines exact or approximate match.
+			Match_Mode     Meaning
+				0    Exact match(default)
+			       -1   Exact match or next smaller item
+				1    Exact match or next larger item
+				2    wildcard character matching
+
+-> search_mode: defines then search direction.
+				Match_Mode   Meaning
+				 1           first to last like vlookup(default)
+				-1           search last to first(reverse direction)
+				 2           Binary search, ascending sorted data
+				-2           Binary search, descending sorted data
+=XLOOKUP(B31,A23:A28,C23:C28,"Invalid Student ID")
+b31  ->  value to search
+a23:a28 :  range of column where will search the value.
+C23:C28  : range of column from where we will get the result value
+"Invalid Student ID": when value is not found, then this message will be printed

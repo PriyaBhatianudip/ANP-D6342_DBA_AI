@@ -1,0 +1,57 @@
+1. Lookup():  it is an older excel function which is used to search for a value in a single row or column and returns the corresponding value from another row or column.
+It is mainly used for approximate match.
+
+Syntax:
+=lookup(lookup value, lookup_vector, [result vector])
+
+lookup value: it is the value we want to search.
+lookup vector :  it is the range of column where we will search the value. if result range/vector is not provided then it will return the searched value.
+result_vector:  it is an optional feature. whenever a value is successfully searched, the result value is returned from the corresponding cell from the given result vector.
+----------------------------------------------------
+Index(): Index is used to retrieve a value from a particular position in a range or table. 
+Unlike vlookup, index function does not search for a value by itself. it returns a value based on the specified row and column position.
+Syntax:
+	=index(array, rownum, [colnum])
+----------------------------------------------------
+Match(): it is used to find the relative position of a specific value in a column or row. It returns the position of the value, not the actual value itself.
+Syntax:
+	=match(lookup value, lookarray, [match_type])
+=> match type defines the type of matching, like
+	0 -> exact match
+	1 -> approximate match . returns largest closest value
+	-2 -> approximate match . returns smallest closest value
+
+=> To get the rownumber we need to provide a single column range and to get the column number, we need to provide the single row range.
+
+---------------------------------------------
+Index + Match function combination 
+-----------------------------
+it is the substitute of lookup functions. 
+These two functions can be combined to get the corresponding values of the given lookup value.
+
+Example :
+find student name using student id
+-> range:  a9 : d20
+-> student name :  b9:b20
+-> we want to find the name of Student with id 103.
+
+=index(b9:b20, match(103, a9:a20, 0))
+=index(b9:b20,4)  => cc
+------------------------------------------------------
+Logical functions
+1. and()  it is used to check more than one condition, if all the conditions are true, then it returns true, otherwise false.
+2. or() : it is used to check more than one condition, if any of the condition is true, then it returns true. It returns false only if all the conditions are false.
+3. not()  :  it reverses the result from true to false and false to true.
+4. if(): it checks the condition for true or false. if condition is true, then it executes the first statement, otherwise it executes the second statement.
+5. ifna():  it is used to encapsulate the a function, which can return #NA error in certain situation. It allows you to provide an alternative answer or approach in case error is coming. So, instead of the error message it will execute the alternative approach.
+=ifna(function, message/value)
+
+
+
+
+
+
+
+
+
+

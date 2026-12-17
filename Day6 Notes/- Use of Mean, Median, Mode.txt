@@ -1,0 +1,29 @@
+-> Use of Mean, Median, Mode
+----------------------------
+mean :  We can use average() function in excel to get the mean of values.
+
+median :  Median is the middle value of a dataset.
+Syntax:
+=median(range)
+
+mode: it is the value that appears most frequently in a dataset.
+->  mode.sngl(): it returns the most frequently occurring value.
+-> MODE.mult(): it returns multiple modes if the dataset has more than one mode.
+-------------------------------------
+Variance :  it is a statistical measure that tells us how spread out a set of data values is from their mean(average).
+low variance :  data value is close to mean.
+high variance :  data values are spread far away from the mean
+Zero variance :  all values are identical.
+
+Excel Functions :-
+->  var.p:  calculate population variance.
+->  var.s : it calculates sample variance.
+
+var.p :   a population refers to the complete set of individuals, objects or observations that we want to study. if we have information about every member of a group, we call it a population data.
+variance =  total/total no of values.
+
+var.s :  when we have limited information, then we use it.
+
+
+
+
